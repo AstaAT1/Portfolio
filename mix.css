@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+.parent{
+    background-image: linear-gradient(to bottom, rgba(26, 26, 26, 0.953), rgb(0, 0, 0));
+      width: 100%;
+    height: 100%;
+    padding: 20px;
+    
+  
+}
+p{
+    color: aliceblue;
+}
+.first{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    padding-bottom: 40px;
+}
+.left{
+    /* width: 50%; */
+    display: flex;
+    column-gap: 10px;
+}
+.right{
+    /* width: 50%; */
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+ 
+}
+.chevron{
+ 
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(29, 22, 22);
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+i{
+    color: aliceblue;
+}
+.border1{
+    
+    padding: 10px;
+    height: 40px;
+    
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    border-radius:50px;
+    background-color: aliceblue;
+}
+.chevronimg{
+    border-radius: 50%;
+    border: 4px solid  rgb(29, 22, 22);
+}
+.middle{
+    background-color: red;
+    display: flex;
+    width: 100%;
+    
+}
+.div2{
+ display: flex;
+ align-items: center;
+ column-gap: 15px;   
+}
+.border2{
+    border: 2px solid;
+    border-radius: 50px;
+    height: 35px;
+    padding: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.middle1{
+    padding-bottom: 20px;
+}
+.playlist{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.part1{
+    display: flex;
+    column-gap: 10px;
+    padding-bottom: 10px;
+}
+.part2{
+    display: flex;
+    column-gap: 10px;
+    
+    
+}
+.arthur{
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.playlist1{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    /* border: 2px solid; */
+    background-color: grey;
+    width: calc(100% / 4);
+    border-radius: 5px;
+}
+.middle2{
+    padding-bottom: 60px;
+}
+
+.last1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 15px;
+}
+.last2{
+    display: flex;
+    align-items: center;
+    width: calc(100% / 5);
+    column-gap: 30px;
+}
+.lewyin{
+    border-radius: 10px;
+    
+}
+h3{
+    color: aliceblue;
+}
+:hover.border2{
+    background-color: rgba(40, 128, 204, 0.429);
+}
